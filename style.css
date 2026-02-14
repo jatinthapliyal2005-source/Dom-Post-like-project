@@ -1,0 +1,44 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+html,body{
+    height:100%;
+    width:100%;
+}
+body{
+    height:100%;
+    width:100%;
+    background:radial-gradient(green,lightgreen);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+#box{
+    height:400px;
+    width:300px;
+    border-radius:20px;
+    background-color: white;
+    position:relative;
+    overflow:hidden;
+}
+#box img{
+    height:100%;
+    width:100%;
+    object-fit:cover;
+    object-position:center;
+    border-radius:20px;
+}
+#box i{
+    font-size:70px;
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%) scale(0);
+    opacity:0.8;
+    color:red;
+    transition:transform ease 0.4s;
+    
+}
